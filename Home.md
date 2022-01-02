@@ -1,1 +1,1 @@
-Welcome to the APRENDIZAJE-MATEM-TICAS wiki!
+Welcome to the APRENDIZAJE-MATEMATICAS wiki!
