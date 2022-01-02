@@ -7,6 +7,6 @@ Una función exponencial es una función que se representa con la ecuación f(x)
 ![Función Exponencial Creciente y Decreciente](https://images.app.goo.gl/aULDyp8TfMWpqreu5)
 
 
-Ahora, observe el siguiente vídeo clase que le ayudara a reforzar los conocimientos:
+Ahora, observe el siguiente vídeo clase que le ayudará a reforzar los conocimientos:
 [Función Exponencial](https://www.youtube.com/watch?v=OQ9zXI1HZw0&t=19s)
 
